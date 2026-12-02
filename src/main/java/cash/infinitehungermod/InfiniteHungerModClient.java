@@ -41,9 +41,8 @@ public class InfiniteHungerModClient implements ClientModInitializer {
 
 			if (IsInfiniteHungerEnabled && MC.player != null) {
 				HungerManager manager = MC.player.getHungerManager();
-				manager.setExhaustion(0.0f);
+//				manager.setExhaustion(0.0f);
 				manager.setFoodLevel(20);
-				manager.setSaturationLevel(20.0f);
 			}
 		});
 
