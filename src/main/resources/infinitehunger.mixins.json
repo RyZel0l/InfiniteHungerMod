@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cash.infinitehungermod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HungerManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "infinitehunger",
+  "version": "${version}",
+  "name": "InfiniteHunger",
+  "description": "Doesn't reduce your hunger bar.",
+  "authors": ["Cash"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["cash.infinitehungermod.InfiniteHungerMod"],
+    "client": ["cash.infinitehungermod.InfiniteHungerModClient"]
+  },
+  "mixins": ["infinitehunger.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": ">=1.20.5 <=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
