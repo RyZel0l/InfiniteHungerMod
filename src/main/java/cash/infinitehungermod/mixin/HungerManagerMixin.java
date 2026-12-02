@@ -1,9 +1,7 @@
 package cash.infinitehungermod.mixin;
 
 import cash.infinitehungermod.InfiniteHungerModClient;
-import net.minecraft.client.MinecraftClient;
 import net.minecraft.entity.player.HungerManager;
-import net.minecraft.entity.player.PlayerEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -31,7 +29,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 	}
 
 	@Inject(method = "update", at = @At("HEAD"))
-	private void lockHungerValues(PlayerEntity player, CallbackInfo ci) {
+	private void lockHungerValues(CallbackInfo ci) {
 		if (InfiniteHungerModClient.IsInfiniteHungerEnabled) {
 			this.foodLevel = 20;
 			this.saturationLevel = 20.0f;
